@@ -59,6 +59,9 @@ return [
             'prefix_indexes' => true,
             'strict' => true,
             'engine' => null,
+            // Sessionens tidszone i databasen. Sæt DB_TIMEZONE=+00:00 når databaseserverens systemtid ikke er UTC,
+            // så TIMESTAMP-kolonner og CURRENT_TIMESTAMP opfører sig som på den oprindelige server (UTC).
+            'timezone' => env('DB_TIMEZONE'),
             'options' => extension_loaded('pdo_mysql') ? array_filter([
                 Mysql::ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
             ]) : [],
@@ -79,6 +82,9 @@ return [
             'prefix_indexes' => true,
             'strict' => true,
             'engine' => null,
+            // Sessionens tidszone i databasen. Sæt DB_TIMEZONE=+00:00 når databaseserverens systemtid ikke er UTC,
+            // så TIMESTAMP-kolonner og CURRENT_TIMESTAMP opfører sig som på den oprindelige server (UTC).
+            'timezone' => env('DB_TIMEZONE'),
             'options' => extension_loaded('pdo_mysql') ? array_filter([
                 Mysql::ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
             ]) : [],
