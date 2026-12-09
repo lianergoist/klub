@@ -231,6 +231,12 @@ Et socialt feed, hvor medlemmerne deler oplevelser, billeder og spørgsmål – 
 
 - **Afklares:** skal alle trænere kunne moderere, eller kun udvalgte personer? Hvor længe gemmes opslag og billeder, og skal de slettes, når et medlem melder sig ud?
 
+- **Afklares:** skal klubben bruge det nye danske sociale medie **Theta** (theta.dk)? Theta har et app-API (OAuth/OpenID Connect og webhooks), hvor en app kan læse og skrive i lukkede grupper. Appen skal dog godkendes og installeres af Theta-teamet. Det frarådes at flytte opslagstavlen til Theta eller at synkronisere den med en Theta-gruppe. Alle medlemmer skulle så have en Theta-konto og give samtykke, moderationen skulle ske to steder, og API'et beskriver ikke upload af billeder eller video. Medlemsindhold og billeder (også af børn) ville ligge hos en tredjepart, og push efter kategori og tælleren for nye opslag ville ikke virke. To lettere muligheder kunne give mening:
+  - klubsystemet bekræfter over for Theta, hvem der er aktive medlemmer, så kun de kan komme ind i klubbens Theta-gruppe.
+  - en klub-bot lægger nye aktiviteter og nyheder i gruppen med et link tilbage til systemet (kun den ene vej).
+
+  Begge dele kræver en aftale med Theta og skal med i databehandleraftalen.
+
 ## Beskeder mellem medlemmer
 
 Private beskeder mellem medlemmer – to eller flere i samme samtale, fx forælder og træner, eller en gruppe der vil aftale at tage på vandet.
